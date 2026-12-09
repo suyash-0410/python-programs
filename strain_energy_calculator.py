@@ -1,5 +1,4 @@
 # STRAIN ENERGY CALCULATOR
-
 print("STRAIN ENERGY CALCULATOR")
 print("1. Axial Loading")
 print("2. Bending")
