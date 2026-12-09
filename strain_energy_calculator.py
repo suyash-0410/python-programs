@@ -1,7 +1,4 @@
 # STRAIN ENERGY CALCULATOR
-# Name  : OMKAR SHIRSATH
-# Class : SE CIVIL
-# Roll  : 22
 
 print("STRAIN ENERGY CALCULATOR")
 print("1. Axial Loading")
