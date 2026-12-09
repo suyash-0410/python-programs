@@ -1,41 +1,65 @@
 # Civil Engineering Python Programs
 
-A collection of 16 Python programs that solve common civil engineering problems, from structural mechanics and estimation to surveying, material testing and data analysis.
+A collection of 16 Python programs that solve common civil engineering problems, from structural mechanics and fluid flow to surveying, quantity estimation, construction management, and statistical analysis.
+
+## Structure
+
+| Folder | Programs | Topics |
+|---|---|---|
+| `strength_of_materials/` | 4 | Strain energy, deflection, Euler buckling, stress-strain plotting |
+| `fluid_mechanics/` | 2 | Friction factor, surface tension |
+| `surveying/` | 2 | Contour maps, tacheometry |
+| `estimation/` | 2 | Brick masonry estimation, staircase estimation |
+| `construction_management/` | 4 | PERT analysis, ABC analysis, cost-benefit analysis, break-even plot |
+| `statistics_regression/` | 2 | Statistical analysis, concrete strength regression |
 
 ## Programs
 
-| # | File | What it does |
-|---|------|--------------|
-| 1 | `strain_energy_calculator.py` | Calculates strain energy stored in a member under axial loading, bending or torsion. |
-| 2 | `euler_buckling_calculator.py` | Finds the critical buckling load of a column using Euler's theory, for rectangular or circular sections and four end conditions. |
-| 3 | `brick_masonry_estimation.py` | Estimates masonry volume, number of bricks, and wet and dry mortar volume for a wall. |
-| 4 | `staircase_estimation.py` | Estimates the number of risers and treads and the concrete volume for a staircase. |
-| 5 | `break_even_plot.py` | Plots cost against quantity for brick, fly ash brick and concrete block to show their break-even points. |
-| 6 | `cost_benefit_analysis.py` | Computes the benefit-cost ratio for several projects and checks whether each is economically feasible. |
-| 7 | `contour_map.py` | Builds a contour map with elevation shading from survey data in a CSV file (`contour.csv`). |
-| 8 | `tacheometry.py` | Calculates horizontal distance, vertical difference and staff-point RL from tacheometric readings. |
-| 9 | `statistical_analysis.py` | Computes mean, standard deviation and mode of cement and aggregate test data, then classifies the material. |
-| 10 | `stress_strain_plotter.py` | Plots a stress-strain curve from a CSV file (`stress_strain.csv`) and finds peak stress, modulus of elasticity and toughness. |
-| 11 | `surface_tension.py` | Calculates the surface tension of water from capillary rise in tubes of different radii and plots rise against radius. |
-| 12 | `friction_factor.py` | Finds the friction factor and total head loss in a pipe for laminar and turbulent flow at different Reynolds numbers. |
-| 13 | `abc_analysis.py` | Classifies inventory items into A, B and C categories by annual consumption value and draws a Pareto chart. |
-| 14 | `pert_analysis.py` | Calculates expected time and variance for project activities using PERT estimates. |
-| 15 | `concrete_strength_regression.py` | Trains a linear regression model to predict concrete compressive strength from mix proportions (`concrete1.csv`). |
-| 16 | `deflection_regression.py` | Trains a linear regression model to predict beam deflection from load, span, E and I (`deflection.csv`). |
+**Strength of Materials**
+- `strain_energy_calculator.py`: Strain energy for axial loading, bending, and torsion
+- `deflection_regression.py`: Beam deflection analysis
+- `euler_buckling_calculator.py`: Critical buckling load for columns
+- `stress_strain_plotter.py`: Stress-strain curve plotting
+
+**Fluid Mechanics**
+- `friction_factor.py`: Friction factor calculations for pipe flow
+- `surface_tension.py`: Surface tension calculations
+
+**Surveying**
+- `contour_map.py`: Contour map generation
+- `tacheometry.py`: Tacheometric distance and level calculations
+
+**Estimation**
+- `brick_masonry_estimation.py`: Quantity estimation for brickwork
+- `staircase_estimation.py`: Quantity estimation for staircases
+
+**Construction Management**
+- `pert_analysis.py`: PERT project scheduling
+- `abc_analysis.py`: ABC inventory classification
+- `cost_benefit_analysis.py`: Cost-benefit evaluation
+- `break_even_plot.py`: Break-even analysis plot
+
+**Statistics and Regression**
+- `statistical_analysis.py`: Statistical analysis of data sets
+- `concrete_strength_regression.py`: Regression analysis of concrete strength test results
 
 ## Requirements
 
-- Python 3.9 or newer
-- Libraries: `numpy`, `pandas`, `scipy`, `matplotlib`, `scikit-learn`, `openpyxl`
+Python 3.8 or newer. Some programs may use additional libraries such as `matplotlib` or `numpy`. Install them with:
 
-```
-pip install numpy pandas scipy matplotlib scikit-learn openpyxl
-```
-
-## How to run
-
-```
-python strain_energy_calculator.py
+```bash
+pip install matplotlib numpy
 ```
 
-Programs 7, 10, 15 and 16 read a CSV file, so keep that file in the same folder as the script.
+## How to Run
+
+Open a terminal in the repository folder and run any program by its path, for example:
+
+```bash
+python strength_of_materials/strain_energy_calculator.py
+```
+
+## Author
+
+Suyash Waghchoure
+Civil Engineering, JIT Nashik (Savitribai Phule Pune University)
